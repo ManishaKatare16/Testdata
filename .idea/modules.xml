@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/.idea/pythonProject.iml" filepath="$PROJECT_DIR$/.idea/pythonProject.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/pythonbyrahul.iml" filepath="$PROJECT_DIR$/.idea/pythonbyrahul.iml" />
+>>>>>>> e242ad33208e4ff4896311af54a659cdde5fe7a6
     </modules>
   </component>
 </project>
